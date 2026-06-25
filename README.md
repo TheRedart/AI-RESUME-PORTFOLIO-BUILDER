@@ -16,7 +16,7 @@ AI-Resume-Portfolio-Builder/
 ├── requirements.txt
 ├── README.md
 ├── .streamlit/
-│   └── secrets.toml          # API keys go here (never push to GitHub)
+│   └── secrets.toml          # API keys go here 
 ├── utils/
 │   ├── ats.py                # ATS keyword extraction & scoring
 │   ├── llm.py                # Groq LLM calls (Llama 3.1)
